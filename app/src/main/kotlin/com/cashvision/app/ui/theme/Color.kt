@@ -1,0 +1,38 @@
+package com.cashvision.app.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// High-contrast palette designed for low-vision readability.
+val primaryLight = Color(0xFF003B5C)
+val onPrimaryLight = Color(0xFFFFFFFF)
+val primaryContainerLight = Color(0xFF00243A)
+val onPrimaryContainerLight = Color(0xFFFFFFFF)
+val secondaryLight = Color(0xFF1B5E20)
+val onSecondaryLight = Color(0xFFFFFFFF)
+val secondaryContainerLight = Color(0xFFD6F5D9)
+val onSecondaryContainerLight = Color(0xFF0A2E0E)
+val tertiaryLight = Color(0xFF7A4B00)
+val onTertiaryLight = Color(0xFFFFFFFF)
+val backgroundLight = Color(0xFFFFFFFF)
+val onBackgroundLight = Color(0xFF111111)
+val surfaceLight = Color(0xFFFFFFFF)
+val onSurfaceLight = Color(0xFF111111)
+val errorLight = Color(0xFFB00020)
+val onErrorLight = Color(0xFFFFFFFF)
+
+val primaryDark = Color(0xFFFFD54F)
+val onPrimaryDark = Color(0xFF111111)
+val primaryContainerDark = Color(0xFF1A1A1A)
+val onPrimaryContainerDark = Color(0xFFFFE082)
+val secondaryDark = Color(0xFF81C784)
+val onSecondaryDark = Color(0xFF0A260D)
+val secondaryContainerDark = Color(0xFF1B3A1E)
+val onSecondaryContainerDark = Color(0xFFC8E6C9)
+val tertiaryDark = Color(0xFF80D8FF)
+val onTertiaryDark = Color(0xFF002638)
+val backgroundDark = Color(0xFF000000)
+val onBackgroundDark = Color(0xFFFFFFFF)
+val surfaceDark = Color(0xFF121212)
+val onSurfaceDark = Color(0xFFFFFFFF)
+val errorDark = Color(0xFFFF6E6E)
+val onErrorDark = Color(0xFF2B0000)

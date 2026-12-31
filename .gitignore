@@ -1,0 +1,37 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+__pycache__/
+*.pyc
+# Never commit private signing keys or passwords!
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+keystore.properties
+# Never commit datasets, archives, videos, or training photos!
+*.zip
+*.tar.gz
+*.mp4
+/training_data/
+/data/
+/cashvision_data/
+/diag_crops/
+/.venv*/
+/colab_package/
+/demo_video/
+/app/release/
